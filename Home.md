@@ -25,16 +25,16 @@ My project is being made for Employers.to put it in more detail the people that 
 ## Implications
 
 ### Aesthetics
->Aesthetics is about...
+>Aesthetics is about how the web page looks good 
 
->I will address this by...
+>I will address this by getting feedback on what i have done from other people 
 
 ### Functionality
->Functionality is about...
+>Functionality is about how well the web site works or just how well anything works 
 
->I will address this by...
+>I will address this by testing as many possible things that could break it and i will check on it regularly to make sure it works properly 
 
 ### Usability
->Usability is about...
+>Usability is about how well it feels to use 
 
->I will address this by...
+>I will address this by getting multiple different people to give me feed back on my work and how well it feels to uses 
